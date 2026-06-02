@@ -15,5 +15,8 @@
     "Console.ReadLine(",
     "TODO",
     "NotImplementedException"
-  ]
+  ],
+  "expected_output_extension": "directory",
+  "expected_output_kind": "directory",
+  "expected_output_cardinality": "multi"
 }
