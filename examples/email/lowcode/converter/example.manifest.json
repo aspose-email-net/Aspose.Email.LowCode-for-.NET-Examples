@@ -13,7 +13,18 @@
     "Aspose.Email.LowCode.Converter.ConvertToMhtml",
     "Aspose.Email.LowCode.Converter.ConvertToMsg"
   ],
-  "status": "repaired",
+  "status": "generated_template_first",
   "input_strategy": "programmatic_input",
-  "input_files": []
+  "input_files": [],
+  "input_format": null,
+  "output_format": null,
+  "operation_kind": "converter",
+  "expected_output_extension": null,
+  "contract_input_format": ".eml",
+  "contract_output_format": "directory",
+  "contract_operation_kind": "converter",
+  "contract_output_kind": "directory",
+  "contract_output_cardinality": "multi",
+  "contract_id": "email/Converter",
+  "contract_hash": "a2010a2cbed99ae3"
 }
