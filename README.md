@@ -21,7 +21,7 @@ dotnet build + runtime execution + output verification.
 
 Convert email messages (EML) to HTML using the async LowCode Converter API.
 
-**Location**: `examples/email/lowcode/email-converter/`
+**Location**: `examples/email/lowcode/converter/`
 
 ```csharp
 using var stream = new MemoryStream(File.ReadAllBytes("input.eml"));
@@ -40,7 +40,7 @@ await Converter.ConvertToHtml(stream, "input.eml", outputHandler);
 ## How to Run
 
 ```bash
-cd examples/email/lowcode/email-converter
+cd examples/email/lowcode/converter
 dotnet run
 ```
 
